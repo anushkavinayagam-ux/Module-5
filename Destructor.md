@@ -22,8 +22,25 @@ The program defines a class `Demo` with:
    - Delete the object using the `del` keyword.
 ## Program
 Add code Here
+```
+class Demo:
+    def __init__(self):
+        self.status = "Alive"
+        print(self.status)
+
+    def __del__(self):
+        print("Object is being destroyed")
+
+obj = Demo()
+
+del obj
+```
 
 ## 🧪 Output
+<img width="1146" height="247" alt="image" src="https://github.com/user-attachments/assets/ed914f26-072f-4f0a-8714-e40b5e6ce773" />
 
 ## Result
+Thus, the Python program to demonstrate a destructor using the __del__() method was successfully executed, and the output was verified.
+
+
 
